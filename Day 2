@@ -1,0 +1,39 @@
+Day 2 – Software Installation and Setup Verification
+Challenge: 28 – Engage / Student Developer Programs
+Organizer: Microsoft
+Domain: Domain 2 – Software Development & Cloud Technologies
+1. Objective
+To install the required software development tools and verify the programming environment.
+2. Activities Completed
+- Installed Visual Studio Code (VS Code).
+- Installed Python programming language.
+- Installed Git for version control.
+- Checked Python installation using CMD.
+- Verified Git installation.
+- Created and executed the first Python program.
+3. Concepts Learned
+- Integrated Development Environment (IDE).
+- Python runtime.
+- Version control system.
+- Software installation and configuration.
+- Basic command-line operations.
+4. Practical Exercises
+- Checked Python version using python --version.
+- Checked Git version using git --version.
+- Created a Python file named day2.py.
+- Executed a basic Python program.
+- Verified the program output.
+5. Tools Used
+- Visual Studio Code
+- Python
+- Git
+- Command Prompt (CMD)
+6. Learning Outcome
+Learned how to install and configure programming tools and verify the development environment for Python programming.
+7. Evidence Collected
+- VS Code installation screenshot.
+- Python version screenshot.
+- Git version screenshot.
+- Python program and output screenshot.
+8. Conclusion
+Successfully completed Day 2 activities by installing the required software development tools and verifying the programming environment.
