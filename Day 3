@@ -1,0 +1,42 @@
+Day 3 – Variables, Data Types and Input/Output
+Challenge: 28 – Engage / Student Developer Programs
+Organizer: Microsoft
+Domain: Domain 2 – Software Development & Cloud Technologies
+1. Objective
+To understand Python variables, data types, and input/output operations through practical programming exercises.
+2. Activities Completed
+- Learned about variables in Python.
+- Studied different data types.
+- Practised integer and floating-point values.
+- Understood string and Boolean data types.
+- Learned input() and print() functions.
+- Created and executed basic Python programs.
+3. Concepts Learned
+- Variables
+- Integer (int)
+- Float (float)
+- String (str)
+- Boolean (bool)
+- Input function
+- Output function
+- Type checking using type().
+4. Practical Exercises
+- Created variables to store student details.
+- Displayed name and age using print().
+- Checked variable data types using type().
+- Accepted user input using input().
+- Performed addition of two numbers.
+- Calculated the total of three subject marks.
+5. Tools Used
+- Visual Studio Code
+- Python
+6. Learning Outcome
+Gained practical knowledge of Python variables, data types, and input/output operations. Improved basic programming skills by creating and executing simple Python programs.
+7. Evidence Collected
+- Python code screenshots.
+- Variable and data type program outputs.
+- Input/output exercise screenshots.
+- Addition program output.
+- Student details program output.
+8. Conclusion
+Successfully completed Day 3 activities and gained a better understanding of Python programming fundamentals through practical exercises.
